@@ -1,0 +1,17 @@
+{
+  "name": "exness",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n frontend,server,ws,poller -c blue,green,yellow,magenta \"bun run dev:frontend\" \"bun run dev:server\" \"bun run dev:ws\" \"bun run dev:poller\"",
+    "dev:frontend": "cd frontend && bun install && bun run dev",
+    "dev:server": "cd server && bun install && bun run src/index.ts",
+    "dev:ws": "cd ws && bun install && bun run index.ts",
+    "dev:poller": "cd price_poller && bun install && bun run src/index.ts",
+    "install:all": "cd frontend && bun install && cd ../server && bun install && cd ../ws && bun install && cd ../price_poller && bun install",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
