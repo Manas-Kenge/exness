@@ -2,6 +2,10 @@
 
 Real-time crypto leverage trading platform with live Binance price feeds, position management, and PnL tracking. Built with TypeScript and Bun.
 
+## Demo
+
+https://github.com/user-attachments/assets/fc9e5cd6-f735-40b1-9bc7-e8c44c256e9a
+
 ## Architecture
 
 ```
